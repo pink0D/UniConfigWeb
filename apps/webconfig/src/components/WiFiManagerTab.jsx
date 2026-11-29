@@ -6,6 +6,7 @@ import ConfirmDialog from './ConfirmDialog.jsx';
 const defaultData = {
   hostname: '',
   timeout: 15,
+  autoStartWiFi: false,
   ap: {
     ssid: '',
     password: '',
@@ -35,6 +36,18 @@ const WiFiForm = ({ data, onDataChange }) => {
 
   return (
     <>
+      <div className="section-toggle">
+        <span className="toggle-label">Auto start WiFi</span>
+        <label className="invert-switch">
+          <input
+            type="checkbox"
+            checked={data.autoStartWiFi || false}
+            onChange={(e) => handleChange('autoStartWiFi', e.target.checked)}
+          />
+          <span className="toggle-slider"></span>
+        </label>
+      </div>
+
       <div className="form-field">
         <label className="form-label">Hostname</label>
         <input
