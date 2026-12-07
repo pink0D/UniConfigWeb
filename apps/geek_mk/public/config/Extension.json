@@ -1,0 +1,18 @@
+{
+    "ProfileManager": {
+        "profiles": [
+            {
+                "name": "Default",
+                "active": true
+            },
+            {
+                "name": "Profile 1",
+                "active": false
+            }
+        ]
+    },
+    "BluetoothSettings": {
+        "enablePairingAfterStartup": true
+    }
+
+}

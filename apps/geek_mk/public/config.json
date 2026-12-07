@@ -1,0 +1,22 @@
+{
+  "settings_title": "WebConfig",
+  "settings_save_redirect": false,
+  "components": [
+    {
+      "name": "MouldKingProfile",
+      "label": "Mould King"
+    },
+    {
+      "name": "ServoProfile",
+      "label": "GeekServo"
+    },
+    {
+      "name": "WiFiManager",
+      "label": "WiFi"
+    },
+    {
+      "name": "Extension",
+      "label": "Ext"
+    }
+  ]
+}
